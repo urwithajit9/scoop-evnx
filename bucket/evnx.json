@@ -1,13 +1,13 @@
 {
-  "version": "0.16.1",
+  "version": "0.17.0",
   "description": "Manage .env files — validate, scan for secrets, convert formats, and sync them end-to-end encrypted",
   "homepage": "https://www.evnx.dev",
   "license": "MIT",
   "notes": "Run 'evnx --help' to get started. Docs: https://docs.evnx.dev/cli",
   "architecture": {
     "64bit": {
-      "url": "https://github.com/urwithajit9/evnx/releases/download/v0.16.1/evnx-x86_64-pc-windows-msvc.zip",
-      "hash": "sha256:b05288cc6155cf21e8a8835893ed3ef099da69d1fddfa35498c115c5a2e473a5",
+      "url": "https://github.com/urwithajit9/evnx/releases/download/v0.17.0/evnx-x86_64-pc-windows-msvc.zip",
+      "hash": "sha256:772b9abbe4d801df9862cc64e2a73ba3e1f87e9ed7445c2a63467a8c14d82f96",
       "bin": [["evnx-x86_64-pc-windows-msvc.exe", "evnx"]]
     }
   },
